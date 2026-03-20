@@ -2,3 +2,4 @@ Hello DevOps Lab
 Learning Git is fun
 New feature added
 New feature added
+New feature added
